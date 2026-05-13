@@ -1,0 +1,8 @@
+python-dotenv>=1.0.1
+selenium>=4.21.0
+openai-whisper>=20231117
+torch
+imageio-ffmpeg>=0.4.9
+gspread>=6.1.2
+google-auth>=2.29.0
+pytest>=8.2.0

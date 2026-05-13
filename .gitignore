@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+*.pyc
+.env
+credentials.json
+data/incoming_audio/
+data/chrome-profile*/
+data/tools/
+data/*.csv

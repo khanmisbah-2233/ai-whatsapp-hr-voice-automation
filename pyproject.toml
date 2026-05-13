@@ -1,0 +1,16 @@
+[project]
+name = "hr-whatsapp-voice-bot"
+version = "1.0.0"
+description = "AI-based WhatsApp voice automation system for HR data management."
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
